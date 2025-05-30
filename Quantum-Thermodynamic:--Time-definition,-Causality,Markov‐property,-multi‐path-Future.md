@@ -18,13 +18,13 @@ The spacetime-entropy mapping is characterized as follows: Each global or local 
 3.1 Special Relativistic Phenomena (Time Dilation & Length Contraction)
 In this framework, time dilation and length contraction—key effects of special relativity—do not arise from geometric deformations of spacetime itself but rather from observational discrepancies caused by dynamic variations in light-path propagation between inertial reference frames. Since the speed of light (c) is the maximum excitation propagation rate in the SEQ network, all spacetime measurements for moving objects are constrained by the discreteness of information transfer. The specific mechanisms are as follows:
 
-Time Dilation (Clock Slowing)
+Time Dilation in SR (Lorentz-FitzGerald Contraction)
 * When an observer measures a moving clock, the recorded time depends on the count of SEQ transitions along the round-trip path of light signals.
 * Due to relative motion, the light path for a moving clock lengthens (as signals must "chase" the moving clock), resulting in a reduced observed frequency of SEQ transitions.
 
 * This manifests as slower perceived time flow, purely a counting effect constrained by the invariance of c, rather than an actual change in the clock’s internal physical processes.
 
-Length Contraction (Lorentz-FitzGerald Contraction)
+Length Contraction in SR (Lorentz-FitzGerald Contraction)
 * Spatial distance measurements also rely on light-signal propagation paths through SEQs.
 * The spatial extent of a moving object (quantified by SEQ count in the direction of motion) appears contracted due to dynamic adjustments in light-path geometry.
 * This is a projection effect caused by the finite speed of light and relative motion, not an actual compression of the object’s SEQ network.
@@ -41,7 +41,6 @@ Difference from General Relativity:
 * Reinterpretation of Special Relativity:
 * This explanation fully reduces special relativity to a dynamic observational phenomenon within a discrete spacetime network.
 * It eliminates the abstract notion of "spacetime itself expanding or contracting" present in continuous spacetime models.
-* All experimentally verified predictions (e.g., time dilation in particle accelerators, muon decay) are preserved, but now derived from a fundamentally discrete and information-based mechanism.
 
 **3.2 General Relativity (Gravitational Time Dilation and Equivalence Principle)**
 
@@ -57,11 +56,7 @@ In this framework, the curvature of spacetime induced by mass or acceleration is
 * Physical interpretation: Time flows slower because quantum state changes occur less frequently in compressed regions
 
 * Equivalence Principle:
-Inertial forces from acceleration arise from dynamic compression of the SEQ network by moving objects
-The compressed SEQ network behaves identically to a static gravitational field
-
-Key insight: Both gravity and inertia emerge from the same underlying quantum mechanical interaction with the SEQ network
-This provides a unified quantum origin for both phenomena
+In the equivalence principle, acceleration, velocity, or other factors affecting the metric are essentially dynamic deformations exerted by moving objects on the SEQ network, whose effects are quasi-equivalent to those of a static gravitational field.
 
 * Theoretical Advantages:
 Naturally avoids singularity problems of continuous spacetime theories
